@@ -1,0 +1,17 @@
+---
+name: backend
+project_root: "/Users/alan/Documents/comun/backend/backend"
+windows:
+- fish:
+    layout: 729c,193x56,0,0{96x56,0,0,0,96x56,97,0,2}
+    panes:
+    - cd /Users/alan/Documents/comun/backend/backend
+    - cd /Users/alan/Documents/comun/backend/backend.debug
+- debug:
+    layout: c840,193x56,0,0,3
+    panes:
+    - cd /Users/alan/Documents/comun/backend/backend.debug
+- debug-alt:
+    layout: c841,193x56,0,0,4
+    panes:
+    - cd /Users/alan/Documents/comun/backend/backend.debug-alt

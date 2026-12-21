@@ -17,6 +17,7 @@ link() { # link <path in repo> <target>
 link fish              ~/.config/fish
 link karabiner         ~/.config/karabiner
 link ghostty           ~/.config/ghostty
+link tmuxinator        ~/.config/tmuxinator
 link git/ignore        ~/.config/git/ignore
 link .gitconfig        ~/.gitconfig
 link .vimrc.after      ~/.vimrc.after
